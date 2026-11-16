@@ -1,4 +1,4 @@
-## User Study & Pilot Testing Plan
+## Pilot Testing Plan
 
 ### 1. Design
 
