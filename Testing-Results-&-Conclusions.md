@@ -1,4 +1,4 @@
-# Pilot Study: Voice & Gesture Interaction Prototype (First Tests)
+# Pilot Study: Voice & Gesture Interaction Prototype 
 
 ## 1. Overview
 
@@ -58,6 +58,10 @@ This page documents the results of the first pilot test of the prototype. Five p
 | P5 | 2.5 | M&K |
 
 **Usability benchmark: 68.** Every participant scored below it.
+
+<img width="974" height="361" alt="image" src="https://github.com/user-attachments/assets/717f4a27-557b-41ce-8451-c7d98cca269b" />
+
+*Figure 1. SUS score per participant. The red line marks the usability benchmark (68); the orange line marks the mean (31). All five participants scored below the benchmark.*
 
 ---
 
