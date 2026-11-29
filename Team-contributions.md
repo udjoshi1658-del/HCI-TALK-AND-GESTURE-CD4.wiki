@@ -1,12 +1,10 @@
-Project Manager
--uday and michaella
-Research Lead
--egor
-Design Lead
--kerem
-Implementation Lead
--Uday and Michaella
-Evaluation Lead
--Martin
-Documentation Lead
--Mohamed
+## Team Roles
+
+| Role | Team Member(s) |
+|---|---|
+| Project Manager | Uday and Michaella |
+| Research Lead | Egor |
+| Design Lead | Kerem |
+| Implementation Lead | Uday and Michaella |
+| Evaluation Lead | Martin |
+| Documentation Lead | Mohamad |
