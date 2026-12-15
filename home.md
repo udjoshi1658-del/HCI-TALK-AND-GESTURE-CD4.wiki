@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Talk &amp; Gesture</h1>
 <p><strong>Designing in 3D without mouse and keyboard.</strong></p>
-<p>Talk &amp; Gesture is a 3D room editor you control with your voice and your hands: say what you want, then show where it goes. It is our group project for the Human–Computer Interaction module.</p>
+<p>Talk & Gesture is a multimodal 3D room editor that combines voice commands with hand-gesture input, offering an alternative to mouse and keyboard for spatial design tasks. It was developed as a group project for the Human–Computer Interaction module.</p>
 <h2>Why</h2>
 <p>Mouse and keyboard are the standard way to work in 3D. Our aim was never to replace them. We wanted to offer an alternative for people who prefer a more active way of working in 3D environments.</p>
 <h2>How it works</h2>
