@@ -37,7 +37,7 @@ Voice + gesture | Select by voice, move by gesture, and give a thumbs-up to conf
 <h2>Weekly logs</h2>
 <ul>
 <li>[[Weekly Log]]</li>
-<li>[[Weekly Log - Final User Test]]</li>
+<li>[[Weekly Log ‐ Final User Test]]</li>
 </ul>
 <h2>Team</h2>
 <p>Uday · Michaella · Egor · Kerem · Martin · Mohamad</p></body></html><!--EndFragment-->
